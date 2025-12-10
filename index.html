@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Botón de música -->
+    <button id="musicButton" class="music-button" aria-label="Reproducir música">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z" fill="currentColor"/>
+        </svg>
+    </button>
+
+    <!-- Audio de fondo -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="media/rockola.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="card-container">
+        <!-- Panel izquierdo: Cinta de película -->
+        <div class="film-strip">
+            <div class="film-strip-content">
+                <div class="image-slide">
+                    <img src="images/bebita.jpg" alt="Foto 1" class="gallery-image" data-message="Desde que llegaste a este mundo, cautivas a todos con esos ojitos hermosos. Tu mirada es el don que la vida te dió, y cada año que pasa se hace más hermosa.">
+                </div>
+                <div class="image-slide">
+                    <img src="images/blusita.jpeg" alt="Foto 2" class="gallery-image" data-message="Tu nobleza no tiene límites, porque incluso cuando podrías endurecerte, eliges comprender. Esa es tu mayor fortaleza: tu forma de amar sin hacer ruido, de dar sin esperar, de quedarte cuando sería más fácil irse. Y sin darte cuenta, haces del mundo (y de mí) algo mejor.">
+                </div>
+                <div class="image-slide">
+                    <img src="images/gafitas.jpg" alt="Foto 3" class="gallery-image" data-message="Tu dedicación no es solo esfuerzo, es entrega verdadera. Cuando amas algo, te das por completo, sin atajos y sin reservas. Pones el corazón en cada detalle, en cada intento, en cada lucha silenciosa. Y esa forma tan tuya de amar lo que haces es otra de las razones por las que admiro todo lo que eres.">
+                </div>
+                <div class="image-slide">
+                    <img src="images/sonrisa.jpg" alt="Foto 4" class="gallery-image" data-message="Hoy, en tu cumpleaños, no solo celebro tu vida, también agradezco profundamente a la vida por permitirme estar nuevamente en tu camino. No hay regalo más grande que ese. Tu presencia es importante para todos los que te rodean, pero para mí tiene un lugar especial, único. Gracias por existir, por ser como eres, por volver a coincidir. Hoy solo deseo que la vida te devuelva, multiplicado, todo lo hermoso que das sin darte cuenta.">
+                </div>
+                <!-- Duplicado para animación infinita -->
+                <div class="image-slide">
+                    <img src="images/bebita.jpg" alt="Foto 1" class="gallery-image" data-message="Desde que llegaste a este mundo, cautivas a todos con esos ojitos hermosos. Tu mirada es el don que la vida te dió, y cada año que pasa se hace más hermosa.">
+                </div>
+                <div class="image-slide">
+                    <img src="images/blusita.jpeg" alt="Foto 2" class="gallery-image" data-message="Tu nobleza no tiene límites, porque incluso cuando podrías endurecerte, eliges comprender. Esa es tu mayor fortaleza: tu forma de amar sin hacer ruido, de dar sin esperar, de quedarte cuando sería más fácil irse. Y sin darte cuenta, haces del mundo (y de mí) algo mejor.">
+                </div>
+                <div class="image-slide">
+                    <img src="images/gafitas.jpg" alt="Foto 3" class="gallery-image" data-message="Tu dedicación no es solo esfuerzo, es entrega verdadera. Cuando amas algo, te das por completo, sin atajos y sin reservas. Pones el corazón en cada detalle, en cada intento, en cada lucha silenciosa. Y esa forma tan tuya de amar lo que haces es otra de las razones por las que admiro todo lo que eres.">
+                </div>
+                <div class="image-slide">
+                    <img src="images/sonrisa.jpg" alt="Foto 4" class="gallery-image" data-message="Hoy, en tu cumpleaños, no solo celebro tu vida, también agradezco profundamente a la vida por permitirme estar nuevamente en tu camino. No hay regalo más grande que ese. Tu presencia es importante para todos los que te rodean, pero para mí tiene un lugar especial, único. Gracias por existir, por ser como eres, por volver a coincidir. Hoy solo deseo que la vida te devuelva, multiplicado, todo lo hermoso que das sin darte cuenta.">
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel derecho: Contenido de texto -->
+        <div class="text-panel">
+            <!-- Decoración superior -->
+            <div class="decoration-top">
+                <svg width="80" height="40" viewBox="0 0 80 40">
+                    <path d="M 10 20 Q 20 10, 30 20 T 50 20 T 70 20" stroke="#000" stroke-width="2" fill="none"/>
+                    <circle cx="40" cy="20" r="3" fill="#000"/>
+                </svg>
+            </div>
+
+            <!-- Título principal -->
+            <h1 class="main-title">A la mujer más linda...</h1>
+
+            <!-- Mensaje personalizado -->
+            <div class="personal-message">
+                <p class="script-text">Mi princesa hermosa</p>
+            </div>
+
+            <!-- Mensaje principal -->
+            <div class="main-message">
+                <p>Este día es por mucho el más especial de todos, porque se cumple un año más de la llegada de una personita sumamente maravillosa, llena de vida, de color y que alumbra el camino de todos aquellos que se acercan a ella.</p>
+                <br/>
+                <p>Has click en cada imagen mi amor... y sabrás de que hablo. Sin más que añadir, recuerda que este día es más que tuyo, y yo agradezco al cielo tener la oportunidad de compartirlo junto a ti.</p>
+            </div>
+
+            <!-- Cierre -->
+            <p class="script-text closing">Te amo, feliz cumpleaños.</p>
+
+            <!-- Decoración inferior -->
+            <div class="decoration-bottom">
+                <svg width="80" height="40" viewBox="0 0 80 40">
+                    <path d="M 10 20 Q 20 30, 30 20 T 50 20 T 70 20" stroke="#000" stroke-width="2" fill="none"/>
+                    <circle cx="40" cy="20" r="3" fill="#000"/>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-text-panel">
+                <div class="decoration-top">
+                    <svg width="60" height="30" viewBox="0 0 80 40">
+                        <path d="M 10 20 Q 20 10, 30 20 T 50 20 T 70 20" stroke="#000" stroke-width="2" fill="none"/>
+                        <circle cx="40" cy="20" r="3" fill="#000"/>
+                    </svg>
+                </div>
+                <p id="modalMessage" class="modal-message"></p>
+                <div class="decoration-bottom">
+                    <svg width="60" height="30" viewBox="0 0 80 40">
+                        <path d="M 10 20 Q 20 30, 30 20 T 50 20 T 70 20" stroke="#000" stroke-width="2" fill="none"/>
+                        <circle cx="40" cy="20" r="3" fill="#000"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
